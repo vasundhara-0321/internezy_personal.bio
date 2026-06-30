@@ -1,0 +1,207 @@
+/* ===== GENERAL STYLING ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color:#f4f7fc;
+    color:#333;
+    line-height:1.8;
+}
+
+/* ===== HEADER ===== */
+
+header{
+    text-align:center;
+    padding:30px;
+}
+
+.profile-img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid #2563eb;
+    object-fit:cover;
+    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+.tagline{
+    margin-top:15px;
+    color:#555;
+    font-weight:500;
+}
+
+/* ===== SECTION DESIGN ===== */
+
+section{
+    width:85%;
+    margin:30px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+section:hover{
+    transform:translateY(-3px);
+}
+
+.section-title{
+    font-size:30px;
+    margin-bottom:20px;
+    border-bottom:3px solid #2563eb;
+    display:inline-block;
+    padding-bottom:5px;
+}
+
+/* ===== ABOUT ===== */
+
+#about p{
+    text-align:justify;
+    margin-bottom:15px;
+}
+
+/* ===== EDUCATION ===== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin:20px 0;
+}
+
+table th{
+    background:#2563eb;
+    color:white;
+    padding:12px;
+}
+
+table td{
+    padding:12px;
+    text-align:center;
+}
+
+table tr:nth-child(even){
+    background:#f1f5f9;
+}
+
+/* ===== SKILLS ===== */
+
+#skills ul{
+    margin-left:25px;
+    margin-top:10px;
+}
+
+#skills li{
+    margin-bottom:8px;
+}
+
+#skills h3{
+    color:#2563eb;
+    margin-top:15px;
+}
+
+/* ===== PROJECTS ===== */
+
+#projects ol{
+    margin-left:25px;
+}
+
+#projects li{
+    margin-bottom:20px;
+}
+
+#projects strong{
+    color:#2563eb;
+}
+
+/* ===== ACHIEVEMENTS ===== */
+
+.achievement-container{
+    display:flex;
+    justify-content:space-evenly;
+    flex-wrap:wrap;
+    margin:30px 0;
+}
+
+.achievement-box{
+    background:#dce3ef;
+    width:200px;
+    height:120px;
+    border-radius:15px;
+    text-align:center;
+    padding-top:20px;
+    margin:10px;
+    transition:0.3s;
+}
+
+.achievement-box:hover{
+    transform:scale(1.05);
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.achievement-box h3{
+    color:#2563eb;
+    font-size:35px;
+}
+
+.achievement-box p{
+    font-size:22px;
+}
+
+#achievements ul{
+    margin-left:25px;
+    margin-top:20px;
+}
+
+#achievements li{
+    margin-bottom:10px;
+}
+
+/* ===== CONTACT ===== */
+
+#contact p{
+    margin:12px 0;
+    font-size:17px;
+}
+
+#contact strong{
+    color:#2563eb;
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+    text-align:center;
+    background:#2563eb;
+    color:white;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media(max-width:768px){
+
+    section{
+        width:95%;
+    }
+
+    .achievement-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .achievement-box{
+        width:220px;
+    }
+
+    .profile-img{
+        width:150px;
+        height:150px;
+    }
+}
